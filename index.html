@@ -93,6 +93,14 @@ header.scrolled{background:rgba(10,24,34,.94);backdrop-filter:blur(10px);box-sha
 .sector{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:20px 22px;font-weight:700;font-size:17px;transition:border-color .25s,background .25s}
 .sector:hover{border-color:var(--gold);background:rgba(201,162,75,.08)}
 .sector svg{color:var(--gold-l);flex:none}
+/* works */
+.works-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.work{border-radius:var(--rad);overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s}
+.work:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(12,26,36,.13);border-color:var(--gold)}
+.work a{display:block;overflow:hidden}
+.work img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.work:hover img{transform:scale(1.05)}
+.work figcaption{padding:12px 16px;font-weight:700;font-size:15px;color:var(--ink)}
 /* why */
 .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .why{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:28px 24px;text-align:center}
@@ -124,6 +132,7 @@ footer small{font-size:13.5px}
   .svc-grid{grid-template-columns:1fr 1fr}
   .why-grid{grid-template-columns:1fr 1fr}
   .sec-grid{grid-template-columns:1fr 1fr}
+  .works-grid{grid-template-columns:1fr 1fr}
   .about-grid,.cta-in{grid-template-columns:1fr}
   .about-img .frame{height:380px}
   .hero-feats{grid-template-columns:1fr}
@@ -152,6 +161,7 @@ footer small{font-size:13.5px}
       <a href="#about">من نحن</a>
       <a href="#services">خدماتنا</a>
       <a href="#sectors">قطاعاتنا</a>
+      <a href="#works">أعمالنا</a>
       <a href="#why">لماذا نحن</a>
       <a href="#contact">تواصل معنا</a>
     </nav>
@@ -282,6 +292,26 @@ footer small{font-size:13.5px}
       <div class="sector rv"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M3 21h18"/><path d="M12 8v6M9 11h6"/></svg>المستشفيات</div>
       <div class="sector rv"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M2 17h20"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/></svg>الفنادق</div>
       <div class="sector rv"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>المباني السكنية</div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kick">معرض الأعمال</span>
+      <h2>من أعمالنا في الواجهات والزجاج</h2>
+      <p>نماذج من أعمال الواجهات الزجاجية والهياكل الزجاجية والأبواب التي ننفّذها بجودة هندسية عالية.</p>
+    </div>
+    <div class="works-grid">
+      <figure class="work rv"><a href="work-1.jpg" target="_blank" rel="noopener"><img src="work-1.jpg" alt="واجهة زجاجية لمبنى حديث أثناء التنفيذ" loading="lazy"></a><figcaption>واجهة زجاجية لمبنى حديث أثناء التنفيذ</figcaption></figure>
+      <figure class="work rv"><a href="work-2.jpg" target="_blank" rel="noopener"><img src="work-2.jpg" alt="واجهات زجاجية وخشبية لفيلا سكنية" loading="lazy"></a><figcaption>واجهات زجاجية وخشبية لفيلا سكنية</figcaption></figure>
+      <figure class="work rv"><a href="work-3.jpg" target="_blank" rel="noopener"><img src="work-3.jpg" alt="واجهة مبنى بفتحات دائرية" loading="lazy"></a><figcaption>واجهة مبنى بفتحات دائرية</figcaption></figure>
+      <figure class="work rv"><a href="work-4.jpg" target="_blank" rel="noopener"><img src="work-4.jpg" alt="واجهة زجاجية منحنية" loading="lazy"></a><figcaption>واجهة زجاجية منحنية</figcaption></figure>
+      <figure class="work rv"><a href="work-5.jpg" target="_blank" rel="noopener"><img src="work-5.jpg" alt="هيكل زجاجي بنظام التثبيت النقطي" loading="lazy"></a><figcaption>هيكل زجاجي بنظام التثبيت النقطي</figcaption></figure>
+      <figure class="work rv"><a href="work-6.jpg" target="_blank" rel="noopener"><img src="work-6.jpg" alt="واجهة زجاجية كاملة لمبنى سكني" loading="lazy"></a><figcaption>واجهة زجاجية كاملة لمبنى سكني</figcaption></figure>
+      <figure class="work rv"><a href="work-7.jpg" target="_blank" rel="noopener"><img src="work-7.jpg" alt="أبواب زجاجية قابلة للطي" loading="lazy"></a><figcaption>أبواب زجاجية قابلة للطي</figcaption></figure>
+      <figure class="work rv"><a href="work-8.jpg" target="_blank" rel="noopener"><img src="work-8.jpg" alt="سقف وواجهات زجاجية لغرفة معيشة" loading="lazy"></a><figcaption>سقف وواجهات زجاجية لغرفة معيشة</figcaption></figure>
     </div>
   </div>
 </section>
